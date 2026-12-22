@@ -1,16 +1,28 @@
-<!DOCTYPE html>
 
-<html>
+<h1>MyBookList</h1>
 
-<head>
-	<link rel="stylesheet" href="styles.css">
-</head>
+<form class="form-group" onsubmit="addbook(event)">
+    <label>Title</label>
+    <input type="text" id="title">
 
-<body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+    <label>Author</label>
+    <input type="text" id="author">
 
-</body>
+    <label>ISBN</label>
+    <input type="text" id="isbn">
 
-</html>
+    <button type="submit" id="submit">Add Book</button>
+</form>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Author</th>
+            <th>ISBN#</th>
+            <th></th>
+        </tr>
+    </thead>
+
+    <tbody id="book-list"></tbody>
+</table>
